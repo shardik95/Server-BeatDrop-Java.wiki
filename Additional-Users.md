@@ -25,5 +25,5 @@ greg - artist
 3. click on upload on left to add songs
 4. click on x on left to delete that song
 5. clicking on feed or followers shows activities and list of followers.
-6. Artist can create a public or private playlist. The public can be seen by everyone. private can be seen only by him
+6. Artist can create a public or private playlist. The public playlist can be seen by everyone. private playlist can be seen only by him
 
