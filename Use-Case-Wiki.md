@@ -1,4 +1,4 @@
-[Use Case 1: User Follows another User]()
+Use Case 1: User Follows another User
 1. Login as User
 2. Search for another user with "@" prepended to the username in the search bar.
 3. Navigate to their public profile page.
